@@ -103,6 +103,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 setTimeout(type, 90);
             }
         }
+        // Moved to js/script.js
     }
     type();
 
